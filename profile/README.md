@@ -20,6 +20,10 @@ Our infrastructure is designed around:
 - **Monitoring:** [Grafana](https://grafana.com/), [Prometheus](https://prometheus.io/), [Loki](https://grafana.com/oss/loki/)
 - **Management:** Docker, Makefiles, Python automation scripts
 
+## 📖 Documentation
+
+For detailed information on how to set up, manage, and troubleshoot our environment, please visit our [Documentation Portal](https://homelab.debdut.in).
+
 ---
 
 *This is an automated homelab environment. For security reasons, all services are strictly internal.*
